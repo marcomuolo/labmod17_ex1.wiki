@@ -32,9 +32,8 @@ dopo aver applicato dei loop di rinforzo su eventuali parti troppo tonde e appli
 
 vista interna 
 
-https://github.com/marcomuolo/labmod17_ex1/blob/master/img/tutorial/870757_TUTORIALEXE1%20(9).png
+![](https://github.com/marcomuolo/labmod17_ex1/blob/master/img/tutorial/870757_TUTORIALEXE1%20(9).png)
 
 successivamente viene allestita la disposizione adatta al rendering dopo aver applicato i vari shape alle copie del modello appena creato.
 
-https://github.com/marcomuolo/labmod17_ex1/blob/master/img/tutorial/870757_TUTORIALEXE1%20(10).png
-
+![](https://github.com/marcomuolo/labmod17_ex1/blob/master/img/tutorial/870757_TUTORIALEXE1%20(10).png)
